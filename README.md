@@ -1,18 +1,44 @@
-## Getting Started
+# Sistema de Refugio de Animales
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Estudiante
 
-## Folder Structure
+Dylan Cabrera
 
-The workspace contains two folders by default, where:
+## Descripción
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Este proyecto consiste en el desarrollo de un sistema de gestión para un refugio de animales utilizando Programación Orientada a Objetos en Java.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+El sistema permite:
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+* Registrar perros y gatos
+* Almacenar animales en una colección dinámica (ArrayList)
+* Buscar animales por ID
+* Mostrar todos los animales
+* Cambiar el estado de un animal (Disponible o Adoptado)
 
-## Dependency Management
+## Estructura de Clases
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+### Animal (abstracta)
+
+Clase base que contiene atributos comunes como id, nombre, edad y estado.
+Define métodos abstractos:
+
+* hacerSonido()
+* mostrarAccion()
+
+### Perro
+
+Hereda de Animal e implementa los métodos abstractos.
+
+### Gato
+
+Hereda de Animal e implementa los métodos abstractos.
+
+### Refugio
+
+Administra una colección de animales usando ArrayList.
+Permite registrar, buscar, mostrar y actualizar animales.
+
+### Main (o App)
+
+Clase principal para ejecutar el programa y probar las funcionalidades.
